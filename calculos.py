@@ -1,0 +1,1 @@
+def calcular_porcentaje(porcentaje:int,)
